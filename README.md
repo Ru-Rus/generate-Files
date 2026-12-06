@@ -1,5 +1,6 @@
 # generate-Files
 
+[![CI](https://github.com/Ru-Rus/generate-Files/actions/workflows/ci.yml/badge.svg)](https://github.com/Ru-Rus/generate-Files/actions/workflows/ci.yml)
 [![Python 3](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Dependencies: None](https://img.shields.io/badge/Dependencies-Standard%20Library%20Only-10B981?style=flat-square)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=flat-square)](./LICENSE)
